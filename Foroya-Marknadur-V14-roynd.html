@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="fo"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111518"><title>Føroya Marknaður V14 (roynd)</title>
+<style>
+:root{font:16px system-ui,Arial;color-scheme:dark;background:#111518;color:#edf3f6}*{box-sizing:border-box}body{margin:0}.wrap{max-width:930px;margin:auto;padding:22px 15px 112px}.top{display:flex;justify-content:space-between;align-items:center;gap:10px}.brand{font-size:clamp(23px,4vw,34px);font-weight:800}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:wait}.primary,.secondary,.danger,.tiny{border:0;border-radius:11px;padding:11px 14px;color:#fff}.primary{background:#518eae}.secondary,.tiny{background:#314551}.danger{background:#843a40}.nav{position:fixed;display:flex;justify-content:space-around;left:0;right:0;bottom:0;padding:10px 2px max(18px,env(safe-area-inset-bottom));background:#192228f5;border-top:1px solid #42515b;z-index:5}.nav button{background:none;color:#c3d4dd;border:0;font-size:12px;display:grid;gap:4px;text-align:center;min-width:45px}.nav b{font-size:24px}.nav button.on{color:#8ed5ff}.box{background:#202a30;border:1px solid #40535e;border-radius:15px;padding:17px;margin:16px 0}.notice{background:#243f4d;border-radius:11px;color:#e2f5ff;font-size:13px;padding:12px;margin:16px 0;line-height:1.5}.field{display:block;margin:13px 0}.field input,.field select,.field textarea,.search{display:block;width:100%;margin-top:7px;background:#141e24;border:1px solid #526c79;border-radius:10px;padding:12px;color:#fff}.field textarea{min-height:85px}h2{margin:23px 0 13px}.chips,.actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.chip{background:#293943;color:#fff;border:1px solid #435866;padding:9px;border-radius:10px}.chip.on{background:#3f7a9a}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{background:#1e2b32;border:1px solid #374b59;border-radius:14px;overflow:hidden;color:#fff;text-align:left;padding:0}.pic{height:155px;display:grid;place-items:center;font-size:50px;background:linear-gradient(135deg,#355565,#273139);overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}.bodycard{padding:12px}.price{font-size:20px;font-weight:800;margin-top:7px}.muted{color:#c7d4db;font-size:13px}.badge{display:inline-block;background:#275b45;border-radius:22px;padding:5px 10px;color:#d9ffeb;font-size:12px;margin-top:8px}.badge.reserved{background:#735524;color:#ffe09d}.badge.sold{background:#4e5257;color:#ddd}.bubble{max-width:85%;width:fit-content;padding:13px;margin:11px 0;background:#31566c;border-radius:13px;white-space:pre-wrap;overflow-wrap:anywhere}.bubble.mine{background:#315343;margin-left:auto}.bubble strong{display:block;font-size:12px;margin-bottom:5px}.back{border:0;background:none;color:#b4dffc;margin-bottom:12px}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.threadbtn{width:100%;display:block;text-align:left;color:#fff}.nav .count{position:absolute;margin-left:18px;margin-top:-4px;background:#c6464c;border-radius:20px;padding:1px 6px;color:white;font-size:11px}.avatar{width:75px;height:75px;border-radius:50%;object-fit:cover;background:#304957}.favorite{background:#314551;border:1px solid #6991a4}.favorite.active{background:#80503a}.profile-card{display:flex;align-items:center;gap:15px}.profile-card img{width:58px;height:58px;border-radius:50%;object-fit:cover}.mini-count{background:#b63c47;color:white;border-radius:13px;padding:3px 7px;font-size:12px;margin-left:6px}.status{color:#a7eecc;min-height:24px}.error{color:#ffbabd}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #a4dbff;outline-offset:2px}
+.card{transition:border-color .18s,transform .18s}.card:active{transform:scale(.985)}.pic{height:clamp(165px,25vw,235px)}.detail-gallery{border-radius:16px;overflow:hidden}.detail-gallery .pic{height:clamp(250px,47vw,410px)}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.filters .field{margin:0}.filters .field input,.filters .field select{margin-top:5px}.filter-actions{display:flex;justify-content:flex-end;margin:10px 0}.danger-outline{border:1px solid #bd7070;color:#ffe3e3;background:#54383d;border-radius:11px;padding:10px 14px}.sellerbar{display:flex;gap:9px;flex-wrap:wrap}.modal{position:fixed;z-index:20;inset:0;background:#000b;display:grid;place-items:center;padding:14px}.modal .panel{width:min(100%,530px);max-height:90vh;overflow:auto}.collage{background:#243945}.small-note{font-size:12px;color:#bacbd3}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9bd7ff;outline-offset:2px}
+.home-hero{padding:22px;background:linear-gradient(135deg,#20495b,#202e35);border:1px solid #4b7185}.home-hero h1{font-size:clamp(25px,5vw,39px);line-height:1.15;margin:12px 0}.home-label{letter-spacing:.12em;color:#a7dfff;font-size:12px;font-weight:800}.home-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.home-category{padding:14px 8px;background:#22353e;border:1px solid #4a6877;border-radius:13px;color:#e8f4fa;display:flex;flex-direction:column;align-items:center;gap:6px;min-height:88px}.home-category span{font-size:28px}.home-category strong{font-size:13px}.home-section{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:15px}.home-section h2{margin:20px 0 12px}.home-section .secondary{white-space:nowrap}@media(max-width:380px){.home-category{min-height:78px;padding:10px 5px}.home-category span{font-size:24px}}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:370px){.brand{font-size:20px}}
+.photo-mini{display:flex;gap:9px;overflow-x:auto;margin:12px 0}.thumb{width:76px;height:68px;min-width:76px;border:2px solid #6991a4;border-radius:9px;padding:0;overflow:hidden;background:#273944}.thumb img{width:100%;height:100%;object-fit:cover}.photo-editor{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:12px 0}.photo-edit-card{background:#1a2932;border:1px solid #516a79;border-radius:12px;padding:7px;min-width:0}.photo-edit-card img{width:100%;height:120px;object-fit:cover;border-radius:7px}.photo-edit-card .actions{justify-content:center}.photo-edit-card .tiny,.photo-edit-card .danger{padding:7px 10px}.review-row{border-top:1px solid #526674;padding:12px 0}.review-row p{margin:7px 0}.review-help{margin:14px 0;padding:15px;border-radius:12px;border:1px solid #6991a4;background:#253d4a;color:#e8f5ff}.review-help p{line-height:1.5}</style></head><body><main class="wrap"><header class="top"><div class="brand">Føroya Marknaður 🇫🇴</div><button type="button" class="tiny" id="lang">FO / EN</button></header><div id="banner" role="status"></div><div id="app"></div></main><nav id="nav" class="nav" aria-label="Navigation"></nav>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+(()=>{'use strict';
+const URL_SB='https://fptyehsywxvcoxjarcdo.supabase.co',KEY='sb_publishable_auHBlllnhSJjhpXp0U51XA_JDaUWIgq',SITE='https://simi-hub123.github.io/Foroya-Marknadur/';
+const db=window.supabase?.createClient(URL_SB,KEY)||null,app=document.querySelector('#app'),nav=document.querySelector('#nav'),banner=document.querySelector('#banner');
+let order='recent',priceFloor='',priceCeiling='',locationFilter='all',statusFilter='all',blockedIds=new Set(),searchVisible=false;
+  let photosByListing={},unread=0,favIds=new Set(),profiles={},profileView=null,readStates={},notificationChannel=null,unreadTimer=null,unreadByThread={};
+  let lang='fo',page='home',itemId=null,editId=null,threadId=null,terms='',category='all',authTab='register',user=null,cloud=[],threads=[],msgs=[],sub=null,connected=false,loading=false;
+const T={fo:{home:'Heim',search:'Leita',sell:'Selja',messages:'Boð',account:'Kontur',mine:'Mínar vørur',new:'Nýggjastu skrásetingar',title:'Navn á vøru',price:'Prísur (kr.)',place:'Bygd / býur',seller:'Navn á seljara',description:'Lýsing',photo:'Mynd (valfrítt)',category:'Bólkur',status:'Støða',available:'Enn til sølu',reserved:'Keypari á veg',sold:'Selt',save:'Goym broytingar',publish:'Legg vøru út',edit:'✏️ Broyt vøru',delete:'Strika vøru',back:'← Aftur',contact:'Skriva til seljara',register:'Stovna konto',login:'Rita inn',logout:'Rita út',username:'Brúkaranavn',email:'Teldupostur',password:'Loyniorð',send:'Send boð',local:'Gomul vøra (bert í tínum kaga)',online:'Á netinum',refresh:'Dagfør',setup:'Dátugrunnurin er ikki klárur enn. Koyr V10 SQL-fíluna í Supabase.',signin:'Rita inn fyri at halda fram.',noitems:'Ongar vørur enn.',nochat:'Ongar samrøður enn.',pick:'Vel eina vøru',minprice:'Minsti prísur',maxprice:'Hægsti prísur',sortby:'Raða eftir',newest:'Nýggjastu',cheapest:'Bíligastu',expensive:'Dýrastu',locationfilter:'Stað',allplaces:'Allar bygdir',anyStatus:'Allar støður',report:'Melda vøru',reportuser:'Melda brúkara',reason:'Orsøk',details:'Frágreiðing',reportSend:'Send fráboðan',block:'Blokera brúkara',unblock:'Tak blokkering burtur',blocked:'Blokeraðir brúkarar',reportSent:'Fráboðanin er send til eftirlit.',blockDone:'Brúkarin er blokeraður. Nýggj boð verða forðað.',notReady:'Nýggja V12-trygdin manglar í Supabase.',close:'Lat aftur',gallery:'Vís mynd',favorites:'Mínir favorittar',profile:'Brúkaravangi',town:'Bygd / býur',avatar:'Profilmynd',saveprofile:'Goym vangamynd',nofavs:'Ongar goymdar vørur enn.',fav:'Goym sum favoritt',unfav:'Tak úr favorittum',notification:'Ólisin boð',profileitems:'Vørur hjá seljara',publicphoto:'Profilmyndir eru almennar.'},en:{home:'Home',search:'Search',sell:'Sell',messages:'Messages',account:'Account',mine:'My listings',new:'Recent listings',title:'Item name',price:'Price (DKK)',place:'Town',seller:'Seller name',description:'Description',photo:'Photo (optional)',category:'Category',status:'Status',available:'Still for sale',reserved:'Buyer on the way',sold:'Sold',save:'Save changes',publish:'Publish listing',edit:'✏️ Edit listing',delete:'Delete listing',back:'← Back',contact:'Message seller',register:'Create account',login:'Log in',logout:'Log out',username:'Username',email:'Email',password:'Password',send:'Send message',local:'Old item (only in your browser)',online:'Online',refresh:'Refresh',setup:'Database is not ready. Run the V10 SQL file in Supabase.',signin:'Log in to continue.',noitems:'No listings yet.',nochat:'No conversations yet.',pick:'Choose a listing',minprice:'Minimum price',maxprice:'Maximum price',sortby:'Sort by',newest:'Newest first',cheapest:'Cheapest first',expensive:'Most expensive first',locationfilter:'Location',allplaces:'All places',anyStatus:'All statuses',report:'Report listing',reportuser:'Report user',reason:'Reason',details:'Details',reportSend:'Submit report',block:'Block user',unblock:'Unblock user',blocked:'Blocked users',reportSent:'The report was submitted for review.',blockDone:'User blocked from new messages.',notReady:'Run the V12 security SQL in Supabase first.',close:'Close',gallery:'View photo',favorites:'My favourites',profile:'Profile',town:'Town / village',avatar:'Profile picture',saveprofile:'Save profile',nofavs:'No saved listings yet.',fav:'Save favourite',unfav:'Remove favourite',notification:'Unread messages',profileitems:'Seller listings',publicphoto:'Profile photos are public.'}};
+const tx=k=>T[lang][k]||k,esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cats={cars:['Bilar','Cars','🚗'],electronics:['Elektronikkur','Electronics','📱'],furniture:['Møblar','Furniture','🛋️'],clothes:['Klæði','Clothing','👕'],houses:['Hús','Housing','🏠'],other:['Annað','Other','📦']};const cname=c=>(cats[c]||cats.other)[lang==='fo'?0:1];
+function localLoad(){try{let a=JSON.parse(localStorage.getItem('fm_listings')||'[]');return Array.isArray(a)?a.filter(x=>x&&x.title).map(x=>({...x,local:true,status:['available','reserved','sold'].includes(x.status)?x.status:'available',category:x.category||x.cat||'other'})):[]}catch{return []}}
+let local=localLoad();const saveLocal=()=>{try{localStorage.setItem('fm_listings',JSON.stringify(local));return true}catch{return false}};
+const all=()=>[...cloud,...local],byId=id=>all().find(x=>String(x.id)===String(id)),isOwner=x=>x&&(x.local||user?.id===x.owner_id),money=n=>Number(n||0).toLocaleString('da-DK')+' kr.',statusBadge=x=>`<span class="badge ${x.status==='sold'?'sold':x.status==='reserved'?'reserved':''}">${tx(x.status||'available')}</span>`,imageLinks=x=>photosByListing[String(x.id)]?.length?photosByListing[String(x.id)]:[x.image_url||x.image].filter(Boolean),picture=x=>imageLinks(x).length?`<img alt="" loading="lazy" src="${esc(imageLinks(x)[0])}">`:`<span>${esc(cats[x.category]?.[2]||'📦')}</span>`;
+function info(s,err=false){banner.innerHTML=s?`<div class="notice ${err?'error':''}">${esc(s)}</div>`:''}
+function note(){return `<div class="notice">${lang==='fo'?'V12 er til royndir. Nýggjar vørur og verulig boð verða goymd á Supabase, tá uppsetingin er liðug. Gomlu V9-vørurnar eru framvegis bert í tínum kaga.':'V12 is for testing. New listings and real messages use Supabase once set up. Old V9 listings are still browser-only.'}</div>`}
+function navDraw(){nav.innerHTML=[['home','⌂'],['search','⌕'],['sell','＋'],['messages','✉'],['account','♙']].map(([k,ico])=>`<button type="button" class="${page===k?'on':''}" data-page="${k}"><b>${ico}</b>${tx(k)}${k==='messages'&&unread?`<span class="mini-count">${unread>99?'99+':unread}</span>`:''}</button>`).join('');nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{cleanup();page=b.dataset.page;itemId=editId=threadId=profileView=null;draw()})}
+function draw(){document.documentElement.lang=lang;navDraw();if(profileView)return sellerProfile();if(editId!==null)return editForm();if(itemId!==null)return detail();if(page==='home')return homePage();if(page==='search')return browse();if(page==='sell')return sellPage();if(page==='messages')return conversations();account()}
+function card(x){return `<button class="card" type="button" data-item="${esc(x.id)}"><div class="pic">${picture(x)}</div><div class="bodycard"><strong>${esc(x.title)}</strong><div class="price">${money(x.price)}</div><div class="muted">${esc(x.place)}</div>${statusBadge(x)}<div class="muted">${x.local?tx('local'):tx('online')}</div></div></button>`}
+function bindCards(){app.querySelectorAll('[data-item]').forEach(b=>b.onclick=()=>{itemId=b.dataset.item;draw()})}
+function homePage(){
+  // Landing page: curated start, unlike the detailed Search view.
+  const latest=all().filter(x=>x.local||!blockedIds.has(x.owner_id))
+    .sort((a,b)=>new Date(b.created_at||0)-new Date(a.created_at||0)).slice(0,8);
+  const count=all().filter(x=>x.local||!blockedIds.has(x.owner_id)).length;
+  app.innerHTML=`<section class="home-hero box">
+    <p class="home-label">🇫🇴 FØROYA MARKNAÐUR</p>
+    <h1>${lang==='fo'?'Keyp og sel í Føroyum':'Buy and sell in the Faroe Islands'}</h1>
+    <p class="muted">${lang==='fo'?'Finn góð tilboð nærhendis ella legg tína egnu vøru út.':'Discover local deals or list something of your own.'}</p>
+    <div class="actions"><button type="button" class="primary" id="homeFind">⌕ ${tx('search')}</button><button type="button" class="secondary" id="homeSell">＋ ${tx('sell')}</button></div>
+    <p class="muted">${count} ${lang==='fo'?'vørur í yvirlitinum':'listings in this preview'}</p>
+  </section>
+  <h2>${lang==='fo'?'Bólkar':'Categories'}</h2>
+  <div class="home-categories">${Object.keys(cats).map(k=>`<button type="button" class="home-category" data-home-cat="${k}"><span aria-hidden="true">${cats[k][2]}</span><strong>${cname(k)}</strong></button>`).join('')}</div>
+  <div class="home-section"><h2>${tx('new')}</h2><button type="button" class="secondary" id="homeShowAll">${lang==='fo'?'Vís alt':'See all'} →</button></div>
+  <div class="grid">${latest.map(card).join('')||`<p class="muted">${tx('noitems')}</p>`}</div>${note()}`;
+  const goSearch=cat=>{category=cat;terms='';page='search';itemId=null;draw()};
+  app.querySelector('#homeFind').onclick=()=>goSearch('all');
+  app.querySelector('#homeShowAll').onclick=()=>goSearch('all');
+  app.querySelector('#homeSell').onclick=()=>{page='sell';draw()};
+  app.querySelectorAll('[data-home-cat]').forEach(b=>b.onclick=()=>goSearch(b.dataset.homeCat));
+  bindCards();
+}
+function browse(){
+  const matching=()=>{
+    let rows=all().filter(x=>{
+      const n=Number(x.price);
+      if(category!=='all'&&x.category!==category)return false;
+      if(locationFilter!=='all'&&x.place!==locationFilter)return false;
+      if(statusFilter!=='all'&&(x.status||'available')!==statusFilter)return false;
+      if(priceFloor!==''&&n<Number(priceFloor))return false;
+      if(priceCeiling!==''&&n>Number(priceCeiling))return false;
+      if(blockedIds.has(x.owner_id)&&!x.local)return false;
+      return [x.title,x.place,cname(x.category)].join(' ').toLowerCase().includes(terms.toLowerCase())
+    });
+    if(order==='low')rows.sort((a,b)=>Number(a.price)-Number(b.price));
+    else if(order==='high')rows.sort((a,b)=>Number(b.price)-Number(a.price));
+    else rows.sort((a,b)=>new Date(b.created_at||0)-new Date(a.created_at||0));
+    return rows;
+  };
+  const places=[...new Set(all().map(x=>x.place).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fo'));
+  app.innerHTML=`<input id="search" class="search" aria-label="${tx('search')}" placeholder="${tx('search')}..." value="${esc(terms)}">
+    <h2>${tx('new')}</h2><div class="chips">${[['all',lang==='fo'?'Alt':'All'],...Object.keys(cats).map(k=>[k,cname(k)])].map(([k,v])=>`<button type="button" data-cat="${k}" class="chip ${k===category?'on':''}">${v}</button>`).join('')}</div>
+    <div class="filters">
+      <label class="field">${tx('minprice')}<input id="minimum" type="number" min="0" step="1" value="${esc(priceFloor)}"></label>
+      <label class="field">${tx('maxprice')}<input id="maximum" type="number" min="0" step="1" value="${esc(priceCeiling)}"></label>
+      <label class="field">${tx('locationfilter')}<select id="placefilter"><option value="all">${tx('allplaces')}</option>${places.map(p=>`<option value="${esc(p)}" ${locationFilter===p?'selected':''}>${esc(p)}</option>`).join('')}</select></label>
+      <label class="field">${tx('sortby')}<select id="sorting"><option value="recent" ${order==='recent'?'selected':''}>${tx('newest')}</option><option value="low" ${order==='low'?'selected':''}>${tx('cheapest')}</option><option value="high" ${order==='high'?'selected':''}>${tx('expensive')}</option></select></label>
+      <label class="field">${tx('status')}<select id="statusfilter"><option value="all">${tx('anyStatus')}</option>${['available','reserved','sold'].map(k=>`<option value="${k}" ${statusFilter===k?'selected':''}>${tx(k)}</option>`).join('')}</select></label>
+    </div><div id="cards" class="grid" style="margin-top:18px">${matching().map(card).join('')}</div>${note()}`;
+  const update=()=>{app.querySelector('#cards').innerHTML=matching().map(card).join('')||`<p class="muted">${tx('noitems')}</p>`;bindCards()};
+  app.querySelector('#search').oninput=e=>{terms=e.target.value;update()};
+  app.querySelector('#minimum').oninput=e=>{priceFloor=e.target.value;update()};
+  app.querySelector('#maximum').oninput=e=>{priceCeiling=e.target.value;update()};
+  app.querySelector('#placefilter').onchange=e=>{locationFilter=e.target.value;update()};
+  app.querySelector('#sorting').onchange=e=>{order=e.target.value;update()};
+  app.querySelector('#statusfilter').onchange=e=>{statusFilter=e.target.value;update()};
+  app.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{category=b.dataset.cat;draw()});bindCards();
+}
+async function reload(){if(!db)return info('Supabase library unavailable',true);const {data,error}=await db.from('fm_listings').select('*').order('created_at',{ascending:false}).limit(200);if(error){connected=false;info(tx('setup')+' ('+error.message+')',true);return}connected=true;cloud=data||[];const {data:photoRows,error:photoErr}=await db.from('fm_listing_photos').select('listing_id,image_url,position').order('position');photosByListing={};if(!photoErr)for(const row of photoRows||[])(photosByListing[String(row.listing_id)]??=[]).push(row.image_url);info('');if(!editId&&!threadId)draw()}
+function sellPage(){const own=[...cloud.filter(x=>x.owner_id===user?.id),...local];app.innerHTML=`<h2>${tx('mine')} (${own.length})</h2>${note()}<div class="grid">${own.map(card).join('')}</div><h2>${tx('sell')}</h2><button type="button" id="new" class="primary">+ ${tx('publish')}</button>`;bindCards();app.querySelector('#new').onclick=()=>{if(!user){page='account';draw();info(tx('signin'),true);return}editId='NEW';draw()}}
+function detail(){const x=byId(itemId);if(!x){itemId=null;draw();return}app.innerHTML=`<button class="back" id="back">${tx('back')}</button><div class="box"><button type="button" class="detail-gallery" id="gallery" style="width:100%;padding:0;border:0;background:transparent"><div class="pic">${picture(x)}</div></button><div class="photo-mini">${imageLinks(x).map((src,i)=>`<button type="button" class="thumb" data-photo-pick="${i}" aria-label="${lang==='fo'?'Mynd':'Photo'} ${i+1}"><img src="${esc(src)}" alt=""></button>`).join('')}</div><h2>${esc(x.title)}</h2><h2>${money(x.price)}</h2><p>📍 ${esc(x.place)}</p>${statusBadge(x)}<h2>${tx('description')}</h2><p style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(x.description||'')}</p><p>${tx('seller')}: ${esc(x.seller_name||x.seller||'')}</p><div class="actions">${isOwner(x)?`<button type="button" class="primary" id="edit">${tx('edit')}</button>`:''}${!x.local&&x.owner_id!==user?.id?`<button type="button" class="secondary" id="contact">${tx('contact')}</button>`:''}${!x.local?`<button type="button" class="danger-outline" id="report-listing">${tx('report')}</button>`:''}${!x.local?`<button class="secondary favorite ${favIds.has(String(x.id))?'active':''}" id="heart" type="button">${favIds.has(String(x.id))?'♥ '+tx('unfav'):'♡ '+tx('fav')}</button><button class="secondary" id="sellerprofile" type="button">${tx('profile')}</button>`:''}</div>${x.local?`<p class="muted">${tx('local')}. ${lang==='fo'?'Legg hana út av nýggjum fyri verulig boð.':'Republish it for real messages.'}</p>`:''}</div>`;app.querySelector('#back').onclick=()=>{itemId=null;draw()};const e=app.querySelector('#edit');if(e)e.onclick=()=>{editId=x.id;itemId=null;draw()};const c=app.querySelector('#contact');if(c)c.onclick=()=>startConversation(x);const h=app.querySelector('#heart');if(h)h.onclick=()=>toggleFavorite(x.id);const p=app.querySelector('#sellerprofile');if(p)p.onclick=()=>{profileView=x.owner_id;itemId=null;draw()};const report=app.querySelector('#report-listing');if(report)report.onclick=()=>showReport({listing_id:x.id,reported_user_id:x.owner_id});const gallery=app.querySelector('#gallery');if(gallery)gallery.onclick=()=>showGallery(x);app.querySelectorAll('[data-photo-pick]').forEach(b=>b.onclick=()=>showGallery(x,Number(b.dataset.photoPick)))}
+async function uploadPhoto(file){if(!file)return null;if(!user)throw Error(tx('signin'));if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>6*1024*1024)throw Error(lang==='fo'?'Vel JPG, PNG ella WEBP undir 6 MB.':'Choose JPG, PNG or WEBP under 6 MB.');const ext=file.type==='image/png'?'png':file.type==='image/webp'?'webp':'jpg',path=user.id+'/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('fm-listing-images').upload(path,file,{contentType:file.type,upsert:false});if(error)throw error;return db.storage.from('fm-listing-images').getPublicUrl(path).data.publicUrl}
+// Restrict Storage removal to URLs from this project's image bucket and owner's own UUID folder.
+function ownedImagePath(url){
+  if(!user||typeof url!=='string')return null;
+  try{
+    const u=new URL(url),base=new URL(URL_SB);
+    const prefix='/storage/v1/object/public/fm-listing-images/';
+    if(u.origin!==base.origin||!u.pathname.startsWith(prefix))return null;
+    const path=decodeURIComponent(u.pathname.slice(prefix.length));
+    if(!path.startsWith(user.id+'/')||path.includes('..')||path.includes('\\')||path.includes('%')||path.endsWith('/'))return null;
+    return path;
+  }catch{return null}
+}
+// Only remove images that are no longer referenced by any listing or photo metadata.
+async function removeUnusedImages(urls){
+  const paths=[];let failed=false;
+  for(const url of new Set(urls)){
+    const path=ownedImagePath(url);if(!path)continue;
+    const [{data:listingRefs,error:le},{data:photoRefs,error:pe}]=await Promise.all([
+      db.from('fm_listings').select('id').eq('image_url',url).limit(1),
+      db.from('fm_listing_photos').select('id').eq('image_url',url).limit(1)
+    ]);
+    if(le||pe){failed=true;continue}
+    if(!(listingRefs?.length||photoRefs?.length))paths.push(path);
+  }
+  if(paths.length){const {error}=await db.storage.from('fm-listing-images').remove(paths);if(error)failed=true}
+  return failed;
+}
+function editForm(){const x=editId==='NEW'?null:byId(editId);if(editId!=='NEW'&&!isOwner(x)){editId=null;page='sell';draw();return}app.innerHTML=`<button class="back" id="back">${tx('back')}</button><h2>${x?tx('edit'):tx('publish')}</h2><form id="form" class="box"><label class="field">${tx('title')}<input name="title" maxlength="100" required value="${esc(x?.title||'')}"></label><label class="field">${tx('price')}<input name="price" type="number" min="0" max="99999999" step="0.01" required value="${x?esc(x.price):''}"></label><label class="field">${tx('category')}<select name="category">${Object.keys(cats).map(k=>`<option value="${k}" ${x?.category===k?'selected':''}>${cname(k)}</option>`).join('')}</select></label><label class="field">${tx('place')}<input name="place" maxlength="70" required value="${esc(x?.place||'Tórshavn')}"></label><label class="field">${tx('seller')}<input name="seller" maxlength="70" required value="${esc(x?.seller_name||x?.seller||user?.user_metadata?.username||'')}"></label><label class="field">${tx('description')}<textarea name="description" maxlength="700">${esc(x?.description||'')}</textarea></label><label class="field">${tx('status')}<select name="status">${['available','reserved','sold'].map(k=>`<option value="${k}" ${x?.status===k?'selected':''}>${tx(k)}</option>`).join('')}</select></label><label class="field">${lang==='fo'?'Myndir (upp til 10)':'Photos (up to 10)'}<input name="photo" type="file" accept="image/jpeg,image/png,image/webp" multiple></label><p class="small-note">${lang==='fo'?'Vel fleiri myndir. Fyrsta myndin er høvuðsmynd. Brúka pílarnar at broyta raðfylgju.':'Select multiple photos. The first is the cover. Use arrows to reorder.'}</p><div id="photoEditor" class="photo-editor"></div><div class="actions"><button class="primary" id="save" type="submit">${x?tx('save'):tx('publish')}</button>${x?`<button class="danger" id="delete" type="button">${tx('delete')}</button>`:''}</div><p class="status" id="formmsg" role="status"></p></form>${note()}`;
+const fmain=app.querySelector('#form');
+  let selection=imageLinks(x||{}).map(url=>({url}));let previews=[];
+  const renderPhotoEditor=()=>{const dst=fmain.querySelector('#photoEditor');dst.innerHTML=selection.map((pic,i)=>`<div class="photo-edit-card"><img alt="" src="${esc(pic.url)}"><div class="actions"><button type="button" class="tiny" data-photo-left="${i}" ${i===0?'disabled':''} aria-label="Move left">←</button><button type="button" class="tiny" data-photo-right="${i}" ${i===selection.length-1?'disabled':''} aria-label="Move right">→</button><button type="button" class="danger" data-photo-remove="${i}" aria-label="Remove">×</button></div>${i===0?`<span class="small-note">${lang==='fo'?'Høvuðsmynd':'Cover photo'}</span>`:''}</div>`).join('');
+    dst.querySelectorAll('[data-photo-left]').forEach(b=>b.onclick=()=>{const i=+b.dataset.photoLeft;[selection[i-1],selection[i]]=[selection[i],selection[i-1]];renderPhotoEditor()});
+    dst.querySelectorAll('[data-photo-right]').forEach(b=>b.onclick=()=>{const i=+b.dataset.photoRight;[selection[i+1],selection[i]]=[selection[i],selection[i+1]];renderPhotoEditor()});
+    dst.querySelectorAll('[data-photo-remove]').forEach(b=>b.onclick=()=>{selection.splice(+b.dataset.photoRemove,1);renderPhotoEditor()});};
+  fmain.elements.photo.onchange=e=>{const arr=Array.from(e.target.files);if(arr.length+selection.length>10){fmain.querySelector('#formmsg').textContent=lang==='fo'?'Í mesta lagi 10 myndir.':'Maximum 10 photos.';e.target.value='';return}for(const file of arr){if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>6*1024*1024){fmain.querySelector('#formmsg').textContent=lang==='fo'?'JPG, PNG ella WEBP undir 6 MB.':'JPG, PNG or WEBP under 6 MB.';continue}const url=URL.createObjectURL(file);previews.push(url);selection.push({url,file})}e.target.value='';renderPhotoEditor()};renderPhotoEditor();
+  const freePreviews=()=>previews.forEach(url=>URL.revokeObjectURL(url));
+  app.querySelector('#back').onclick=()=>{freePreviews();editId=null;page='sell';draw()};app.querySelector('#form').onsubmit=async e=>{e.preventDefault();const f=e.currentTarget,btn=f.querySelector('#save'),msg=f.querySelector('#formmsg'),val=k=>f.elements[k].value.trim(),price=Number(val('price'));if(!val('title')||!val('price')||!Number.isFinite(price)||price<0||price>99999999){msg.textContent=lang==='fo'?'Rita navn og rættan prís.':'Enter valid name and price.';return}btn.disabled=true;msg.textContent=lang==='fo'?'Goymi...':'Saving...';let cleanupWarning=false;try{const y={title:val('title'),price,place:val('place')||'Tórshavn',seller_name:val('seller')||'Seljari',description:val('description'),category:val('category'),status:val('status')};if(x?.local){if(selection.length>1)throw Error(lang==='fo'?'Gomlu lokalu vørurnar stuðla bara einari mynd. Legg vøruna út á nýggjum.':'Old browser-only listings allow one image. Republish the item.');let image=selection[0]?.url||'';if(selection[0]?.file){image=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(selection[0].file)})}local=local.map(z=>z.id===x.id?{...x,...y,seller:y.seller_name,image}:z);if(!saveLocal())throw Error('Kundi ikki goyma í kaganum')}
+    else{
+      if(!user)throw Error(tx('signin'));
+      const oldUrls=x?imageLinks(x).slice():[];
+      const urls=[];for(const pic of selection){urls.push(pic.file?await uploadPhoto(pic.file):pic.url)}
+      y.image_url=urls[0]||null;
+      let listingId=x?.id;
+      if(x){const {error}=await db.from('fm_listings').update(y).eq('id',x.id);if(error)throw error}
+      else{y.owner_id=user.id;const {data,error}=await db.from('fm_listings').insert(y).select('id').single();if(error)throw error;listingId=data.id}
+      // Preserve metadata until the listing itself is safely saved.
+      const {error:delErr}=await db.from('fm_listing_photos').delete().eq('listing_id',listingId);if(delErr)throw delErr;
+      if(urls.length){const {error:addErr}=await db.from('fm_listing_photos').insert(urls.map((url,i)=>({listing_id:listingId,image_url:url,position:i})));if(addErr)throw addErr}
+        await reload();
+        // Only after DB changes succeeded, try to remove files no longer referenced.
+        const stale=oldUrls.filter(url=>!urls.includes(url));
+        cleanupWarning=stale.length?await removeUnusedImages(stale):false;
+      }
+      freePreviews();editId=null;itemId=null;page='sell';draw();
+      if(cleanupWarning)info(lang==='fo'?'Vøran er goymd, men summar gamlar myndir kundu ikki strikast úr goymsluni.':'Listing saved, but some old images could not be removed from storage.',true)
+      }catch(err){msg.textContent=err.message||'Error'}finally{btn.disabled=false}};
+const del=app.querySelector('#delete');if(del)del.onclick=async()=>{
+    if(!confirm(lang==='fo'?'Strika hesa vøru? Tað strikar eisini samrøður hjá henni.':'Delete listing and all its conversations?'))return;
+    del.disabled=true;
+    try{
+      let problem=false;
+      if(x.local){local=local.filter(z=>z.id!==x.id);if(!saveLocal())throw Error('Could not delete')}
+      else{
+        const oldUrls=imageLinks(x).slice();
+        const {error}=await db.from('fm_listings').delete().eq('id',x.id);if(error)throw error;
+        await reload();
+        problem=await removeUnusedImages(oldUrls);
+      }
+      freePreviews();editId=null;page='sell';draw();
+      if(problem)info(lang==='fo'?'Vøran er strikað, men nakrar myndir eru møguliga enn í goymsluni.':'Listing deleted, but some images might remain in storage.',true)
+    }catch(err){const status=app.querySelector('#formmsg');if(status)status.textContent=err.message||'Error'}
+    finally{if(del.isConnected)del.disabled=false}
+  };
+}
+async function startConversation(x){if(!user){page='account';itemId=null;draw();info(tx('signin'),true);return}if(x.owner_id===user.id)return;if(blockedIds.has(x.owner_id)){info(tx('blockDone'),true);return}info('');const who=user.user_metadata?.username||'Keypari';const {data:existing,error:lookupErr}=await db.from('fm_conversations').select('id').eq('listing_id',x.id).eq('buyer_id',user.id).maybeSingle();if(lookupErr){info(lookupErr.message,true);return}let id=existing?.id;if(!id){const {data,error}=await db.from('fm_conversations').insert({listing_id:x.id,buyer_id:user.id,seller_id:x.owner_id,buyer_name:who.slice(0,70),seller_name:x.seller_name}).select('id').single();if(error){info(error.message,true);return}id=data.id}itemId=null;page='messages';threadId=id;await conversations()}
+function cleanup(){if(sub&&db){db.removeChannel(sub);sub=null}}
+async function conversations(){cleanup();if(!user){app.innerHTML=`<h2>${tx('messages')}</h2><div class="notice">${tx('signin')}</div>`;return}app.innerHTML=`<h2>${tx('messages')}</h2><p class="muted">${lang==='fo'?'Bara luttakarar síggja síni boð.':'Only participants can read their messages.'}</p><p role="status" id="chatstatus">${lang==='fo'?'Heinti boð...':'Loading...'}</p>`;let {data,error}=await db.from('fm_conversations').select('id,listing_id,buyer_id,seller_id,buyer_name,seller_name,created_at').order('created_at',{ascending:false});if(error){app.querySelector('#chatstatus').textContent=error.message;return}threads=data||[];if(!threadId){app.innerHTML=`<h2>${tx('messages')}</h2><button class="secondary" id="refresh">${tx('refresh')}</button>${threads.length?threads.map(c=>`<button type="button" class="box threadbtn" data-thread="${esc(c.id)}"><strong>${esc(byId(c.listing_id)?.title||'Vøra')}</strong><div class="muted">${esc(user.id===c.seller_id?c.buyer_name:c.seller_name)}${threadUnread(c.id)?` <span class="mini-count">${threadUnread(c.id)}</span>`:''}</div></button>`).join(''):`<p class="muted">${tx('nochat')}</p>`}`;app.querySelector('#refresh').onclick=()=>conversations();app.querySelectorAll('[data-thread]').forEach(b=>b.onclick=()=>{threadId=b.dataset.thread;conversations()});return}const c=threads.find(x=>x.id===threadId);if(!c){threadId=null;conversations();return}let label=byId(c.listing_id)?.title||'Vøra';app.innerHTML=`<button class="back" id="back">${tx('back')}</button><h2>${esc(label)}</h2><p class="muted">${esc(c.buyer_name)} ↔ ${esc(c.seller_name)}</p><div class="box" id="bubbles" aria-live="polite">${lang==='fo'?'Heinti boð...':'Loading...'}</div><form class="box" id="chatForm"><label class="field">${tx('send')}<textarea id="msgText" maxlength="500" required placeholder="${lang==='fo'?'Skriva eini boð...':'Write a message...'}"></textarea></label><button type="submit" class="primary" id="send">${tx('send')}</button><button type="button" class="secondary" id="refresh">${tx('refresh')}</button><p class="status" id="chatstatus" role="status"></p></form>`;
+app.querySelector('#back').onclick=()=>{cleanup();threadId=null;conversations()};app.querySelector('#refresh').onclick=()=>loadMessages();app.querySelector('#chatForm').onsubmit=async e=>{e.preventDefault();const input=app.querySelector('#msgText'),txt=input.value.trim(),btn=app.querySelector('#send'),s=app.querySelector('#chatstatus');if(!txt)return;btn.disabled=true;try{const {error}=await db.from('fm_messages').insert({conversation_id:c.id,sender_id:user.id,body:txt});if(error)throw error;input.value='';s.textContent='';await loadMessages()}catch(error){s.textContent=error.message}finally{btn.disabled=false}};
+await loadMessages();sub=db.channel('fm-thread-'+c.id).on('postgres_changes',{event:'INSERT',schema:'public',table:'fm_messages',filter:'conversation_id=eq.'+c.id},()=>{if(threadId===c.id)loadMessages()}).subscribe()}
+async function loadMessages(){if(!threadId||!user)return;const id=threadId;let {data,error}=await db.from('fm_messages').select('id,conversation_id,sender_id,body,created_at').eq('conversation_id',id).order('created_at',{ascending:true}).limit(200);if(threadId!==id||!app.querySelector('#bubbles'))return;if(error){app.querySelector('#bubbles').textContent=error.message;return}const c=threads.find(t=>t.id===id);msgs=data||[];if(msgs.length)markConversationRead(id);app.querySelector('#bubbles').innerHTML=msgs.length?msgs.map(m=>`<div class="bubble ${m.sender_id===user.id?'mine':''}"><strong>${esc(m.sender_id===c.buyer_id?c.buyer_name:c.seller_name)} · ${esc(new Date(m.created_at).toLocaleString(lang==='fo'?'fo-FO':'en-GB'))}</strong>${esc(m.body)}</div>`).join(''):`<p class="muted">${lang==='fo'?'Byrja samrøðuna!':'Start the conversation!'}</p>`}
+
+  async function loadExtras(){
+    if(!db||!user)return;
+    const uid=user.id;
+    const [{data:f,error:fe},{data:r,error:re}]=await Promise.all([
+      db.from('fm_favorites').select('listing_id').eq('user_id',uid),
+      db.from('fm_conversation_reads').select('conversation_id,read_at').eq('user_id',uid)
+    ]);
+    if(user?.id!==uid)return;
+    if(!fe)favIds=new Set((f||[]).map(x=>String(x.listing_id)));
+    const {data:blocks,error:blockError}=await db.from('fm_blocks').select('blocked_id').eq('blocker_id',uid);if(!blockError)blockedIds=new Set((blocks||[]).map(x=>x.blocked_id));
+    if(!re)readStates=Object.fromEntries((r||[]).map(x=>[String(x.conversation_id),x.read_at]));
+    if(fe||re)info(lang==='fo'?'Koyr fyrst V11 SQL-fíluna í Supabase.':'Run the V11 SQL in Supabase first.',true);
+    if(page==='account'&&app.querySelector('#v11profile'))renderMyProfile();
+    await refreshUnread();
+    if(!notificationChannel){
+      notificationChannel=db.channel('fm-v11-notifications-'+uid)
+        .on('postgres_changes',{event:'INSERT',schema:'public',table:'fm_messages'},()=>refreshUnread())
+        .subscribe();
+    }
+    if(!unreadTimer)unreadTimer=setInterval(()=>{if(user)refreshUnread()},30000);
+  }
+  function clearExtras(){
+    if(notificationChannel&&db)db.removeChannel(notificationChannel);
+    notificationChannel=null;if(unreadTimer)clearInterval(unreadTimer);unreadTimer=null;
+    favIds=new Set();readStates={};unread=0;unreadByThread={};profiles={};blockedIds=new Set();navDraw();
+  }
+  async function refreshUnread(){
+    if(!user||!db)return;
+    const uid=user.id;
+    const [{data:cs,error:e1},{data:ms,error:e2},{data:rs,error:e3}]=await Promise.all([
+      db.from('fm_conversations').select('id,buyer_id,seller_id').limit(500),
+      db.from('fm_messages').select('conversation_id,sender_id,created_at').order('created_at',{ascending:false}).limit(1000),
+      db.from('fm_conversation_reads').select('conversation_id,read_at').eq('user_id',uid)
+    ]);
+    if(user?.id!==uid||e1||e2||e3)return;
+    readStates=Object.fromEntries((rs||[]).map(r=>[String(r.conversation_id),r.read_at]));
+    const permitted=new Set((cs||[]).filter(c=>c.buyer_id===uid||c.seller_id===uid).map(c=>String(c.id)));
+    let n=0;unreadByThread={};
+    for(const m of ms||[]){const id=String(m.conversation_id);if(permitted.has(id)&&m.sender_id!==uid&&(!readStates[id]||new Date(m.created_at)>new Date(readStates[id]))){n++;unreadByThread[id]=(unreadByThread[id]||0)+1}}
+    unread=n;navDraw();
+    if(page==='messages'&&!threadId&&document.querySelector('#app [data-thread]')){
+      // Show updated counts on next navigation/refresh without interrupting the user.
+    }
+  }
+  function threadUnread(id){return unreadByThread[String(id)]||0}
+  async function markConversationRead(id){
+    if(!user||!db||threadId!==id)return;
+    const uid=user.id,when=new Date().toISOString();readStates[String(id)]=when;
+    const {error}=await db.from('fm_conversation_reads').upsert({user_id:uid,conversation_id:id,read_at:when},{onConflict:'user_id,conversation_id'});
+    if(error)info(error.message,true);
+    else refreshUnread();
+  }
+  async function toggleFavorite(id){
+    if(!user){page='account';itemId=null;draw();info(tx('signin'),true);return}
+    const uid=user.id,had=favIds.has(String(id));
+    const {error}=had?await db.from('fm_favorites').delete().eq('user_id',uid).eq('listing_id',id)
+      :await db.from('fm_favorites').insert({user_id:uid,listing_id:id});
+    if(error){info(error.message,true);return}
+    if(had)favIds.delete(String(id));else favIds.add(String(id));
+    draw();
+  }
+  async function getProfile(id){
+    if(!id||!db)return null;
+    if(profiles[id])return profiles[id];
+    const {data,error}=await db.from('fm_profiles').select('id,username,town,avatar_url').eq('id',id).maybeSingle();
+    if(error){info(error.message,true);return null}
+    if(data)profiles[id]=data;
+    return data;
+  }
+      async function renderSellerReviews(id){
+      const bio=app.querySelector('#sellerbio');if(!bio||!db)return;
+      const {data,error}=await db.from('fm_seller_reviews').select('id,seller_id,reviewer_id,rating,body,created_at').eq('seller_id',id).order('created_at',{ascending:false}).limit(100);
+      if(profileView!==id||!app.querySelector('#sellerbio'))return;
+      const box=document.createElement('section');box.className='box';box.innerHTML=`<h3>⭐ ${lang==='fo'?'Ummæli':'Reviews'}</h3>`;
+      if(error){box.innerHTML+=`<p role="status" class="error">${lang==='fo'?'V13 dátugrunnurin manglar':'V13 database setup is missing'}: ${esc(error.message)}</p>`;bio.append(box);return}
+      const rows=data||[],avg=rows.length?(rows.reduce((n,r)=>n+Number(r.rating),0)/rows.length).toFixed(1):null;
+      box.innerHTML+=`<p>${avg?`⭐ ${avg}/5 · ${rows.length}`:(lang==='fo'?'Enn eingi ummæli.':'No reviews yet.')}</p>`;
+      for(const r of rows){const el=document.createElement('div');el.className='review-row';el.innerHTML=`<strong>${'★'.repeat(r.rating)}${'☆'.repeat(5-r.rating)}</strong><p style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(r.body)}</p><small>${esc(new Date(r.created_at).toLocaleDateString())}</small>${user?.id===r.reviewer_id?` <button type="button" class="tiny" data-delete-review="${esc(r.id)}">${lang==='fo'?'Strika':'Delete'}</button>`:''}`;box.append(el)}
+      if(user&&user.id!==id&&!rows.some(r=>r.reviewer_id===user.id)){
+        // Check exact seller relationship before presenting the review form.
+        const {data:contacted,error:contactErr}=await db.from('fm_conversations').select('id').eq('buyer_id',user.id).eq('seller_id',id).limit(1);
+        if(profileView!==id)return;
+        if(contactErr){const msg=document.createElement('p');msg.className='notice error';msg.textContent=lang==='fo'?'Kundi ikki kanna, um tú hevur havt samband við seljaran. Royn aftur seinni.':'Could not check whether you contacted this seller. Please try again later.';box.append(msg)}
+        else if(!contacted?.length){
+          const hint=document.createElement('div');hint.className='review-help';
+          hint.innerHTML=`<strong>ℹ️ ${lang==='fo'?'Hví kann eg ikki skriva ummæli?':'Why can’t I post a review?'}</strong><p>${lang==='fo'?'Tú mást fyrst hava havt samband við júst henda seljaran í Føroya Marknaður. Hetta ger tað truplari at skriva tilvildarlig ummæli. Ein samrøða er tó ikki prógv um eitt keyp.':'First contact this seller through Føroya Marknaður. This helps reduce random reviews, but a conversation does not prove a purchase.'}</p>`;
+          const listing=cloud.find(x=>x.owner_id===id);
+          if(listing){const btn=document.createElement('button');btn.type='button';btn.className='primary';btn.textContent=lang==='fo'?'💬 Skriva til seljaran':'💬 Message seller';btn.onclick=()=>{profileView=null;startConversation(listing)};hint.append(btn)}
+          else {const msg=document.createElement('p');msg.className='small-note';msg.textContent=lang==='fo'?'Ongin vøra hjá seljaranum er tøk at skriva um nú.':'No listing from this seller is currently available to contact.';hint.append(msg)}
+          box.append(hint);
+        }else{
+        const f=document.createElement('form');f.innerHTML=`<h4>${lang==='fo'?'Skriva ummæli':'Write a review'}</h4><p class="small-note">${lang==='fo'?'Bert brúkarar, sum hava havt samband við seljaran, kunnu skriva. Hetta váttar ikki eitt keyp.':'Only users who contacted this seller can review. This does not verify a purchase.'}</p><label class="field">${lang==='fo'?'Stjørnur':'Rating'}<select name="rating">${[5,4,3,2,1].map(v=>`<option value="${v}">${v} ★</option>`).join('')}</select></label><label class="field">${lang==='fo'?'Ummæli':'Review'}<textarea maxlength="600" minlength="5" required name="body"></textarea></label><button type="submit" class="primary">${lang==='fo'?'Send ummæli':'Post review'}</button><p class="status" role="status"></p>`;
+        f.onsubmit=async e=>{e.preventDefault();const btn=f.querySelector('button'),msg=f.querySelector('.status');btn.disabled=true;const {error}=await db.from('fm_seller_reviews').insert({seller_id:id,reviewer_id:user.id,rating:Number(f.elements.rating.value),body:f.elements.body.value.trim()});if(error){msg.textContent=(error.code==='42501'||/row.level security|violates row-level security/i.test(error.message||''))?(lang==='fo'?'Tú mást fyrst hava havt samband við júst henda seljaran, áðrenn tú kanst skriva ummæli.':'You must contact this seller before posting a review.'):(error.code==='23505'?(lang==='fo'?'Tú hevur longu skrivað eitt ummæli um henda seljaran.':'You have already reviewed this seller.'):error.message);btn.disabled=false}else sellerProfile()};box.append(f)
+        }
+      }
+      bio.append(box);bio.querySelectorAll('[data-delete-review]').forEach(b=>b.onclick=async()=>{if(!confirm(lang==='fo'?'Strika ummælið?':'Delete your review?'))return;const {error}=await db.from('fm_seller_reviews').delete().eq('id',b.dataset.deleteReview);if(error)info(error.message,true);else sellerProfile()})
+    }
+async function sellerProfile(){
+    const id=profileView;
+    app.innerHTML=`<button class="back" id="profileback">${tx('back')}</button><h2>${tx('profile')}</h2><div class="box" id="sellerbio">...</div><h2>${tx('profileitems')}</h2><div class="grid">${cloud.filter(x=>x.owner_id===id).map(card).join('')}</div>`;
+    app.querySelector('#profileback').onclick=()=>{profileView=null;draw()};bindCards();
+    const p=await getProfile(id);if(profileView!==id)return;
+    app.querySelector('#sellerbio').innerHTML=`<div class="profile-card">${p?.avatar_url?`<img src="${esc(p.avatar_url)}" alt="">`:''}<div><strong>${esc(p?.username||cloud.find(x=>x.owner_id===id)?.seller_name||'Seljari')}</strong><div class="muted">${esc(p?.town||'')}</div></div></div>`;
+    await renderSellerReviews(id);if(user?.id!==id&&id){const controls=document.createElement('div');controls.className='sellerbar';controls.innerHTML=`<button class="danger-outline" id="reportuser">${tx('reportuser')}</button>${user?`<button class="secondary" id="blockuser">${blockedIds.has(id)?tx('unblock'):tx('block')}</button>`:''}`;app.querySelector('#sellerbio').append(controls);controls.querySelector('#reportuser').onclick=()=>showReport({reported_user_id:id});const block=controls.querySelector('#blockuser');if(block)block.onclick=()=>toggleBlock(id)}
+  }
+  async function renderMyProfile(){
+    if(!user)return;
+    const uid=user.id,spot=app.querySelector('#v11profile');if(!spot)return;
+    const profile=await getProfile(uid);
+    if(user?.id!==uid||!app.querySelector('#v11profile'))return;
+    spot.innerHTML=`<div class="box"><h2>${tx('profile')}</h2>
+      ${profile?.avatar_url?`<img class="avatar" src="${esc(profile.avatar_url)}" alt="">`:''}
+      <form id="profileform">
+      <label class="field">${tx('username')}<input name="username" maxlength="40" required value="${esc(profile?.username||user.user_metadata?.username||'')}"></label>
+      <label class="field">${tx('town')}<input name="town" maxlength="70" value="${esc(profile?.town||'')}"></label>
+      <label class="field">${tx('avatar')}<input name="avatar" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <p class="muted">${tx('publicphoto')}</p><button class="primary" type="submit">${tx('saveprofile')}</button><p class="status" id="profilestatus" role="status"></p>
+      </form></div><section class="box"><h2>♥ ${tx('favorites')}</h2><div id="favs"></div></section><section class="box"><h2>${tx('blocked')}</h2><div id="blockedlist"></div></section>`;
+    const favs=app.querySelector('#favs');const saved=cloud.filter(x=>favIds.has(String(x.id)));
+    favs.innerHTML=saved.length?`<div class="grid">${saved.map(card).join('')}</div>`:`<p class="muted">${tx('nofavs')}</p>`;
+    bindCards();
+    const blockedList=app.querySelector('#blockedlist');if(blockedList){blockedList.innerHTML=blockedIds.size?[...blockedIds].map(id=>`<button type="button" class="secondary" data-unblock="${esc(id)}">${tx('unblock')} (${esc(id.slice(0,8))})</button>`).join(' '):'<p class="muted">—</p>';blockedList.querySelectorAll('[data-unblock]').forEach(b=>b.onclick=()=>toggleBlock(b.dataset.unblock))}
+    app.querySelector('#profileform').onsubmit=async e=>{
+      e.preventDefault();const form=e.currentTarget,status=form.querySelector('#profilestatus'),btn=form.querySelector('button[type=submit]');btn.disabled=true;
+      try{
+        let username=form.elements.username.value.trim(),town=form.elements.town.value.trim();if(!username||username.length>40)throw Error('Invalid username');
+        let avatar_url=profile?.avatar_url||null,file=form.elements.avatar.files[0];
+        if(file){
+          if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>2*1024*1024)throw Error('Choose JPG, PNG or WEBP under 2 MB');
+          const src=URL.createObjectURL(file);
+          try{
+            const im=new Image();im.src=src;await im.decode();const canvas=document.createElement('canvas');const scale=Math.min(1,400/Math.max(im.width,im.height));canvas.width=Math.max(1,Math.round(im.width*scale));canvas.height=Math.max(1,Math.round(im.height*scale));canvas.getContext('2d').drawImage(im,0,0,canvas.width,canvas.height);
+            const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.8));if(!blob)throw Error('Image unavailable');
+            const path=uid+'/'+crypto.randomUUID()+'.jpg';const {error:uploadErr}=await db.storage.from('fm-avatars').upload(path,blob,{contentType:'image/jpeg',upsert:false});if(uploadErr)throw uploadErr;
+            avatar_url=db.storage.from('fm-avatars').getPublicUrl(path).data.publicUrl;
+          }finally{URL.revokeObjectURL(src)}
+        }
+        const {error}=await db.from('fm_profiles').upsert({id:uid,username,town,avatar_url,updated_at:new Date().toISOString()},{onConflict:'id'});if(error)throw error;
+        profiles[uid]={id:uid,username,town,avatar_url};
+        status.textContent=lang==='fo'?'Vangin er goymdur!':'Profile saved!';
+        if(avatar_url){const prev=spot.querySelector('.avatar');if(prev)prev.src=avatar_url;else{const img=document.createElement('img');img.className='avatar';img.src=avatar_url;spot.querySelector('h2').after(img)}}
+      }catch(err){status.textContent=err.message}finally{btn.disabled=false}
+    };
+  }
+
+function showGallery(x,startAt=0){
+  const urls=imageLinks(x);if(!urls.length)return;let i=Math.max(0,Math.min(urls.length-1,startAt));
+  const overlay=document.createElement('div');overlay.className='modal';
+  overlay.innerHTML=`<section class="box panel" role="dialog" aria-modal="true" aria-label="${tx('gallery')}"><div class="actions" style="justify-content:space-between"><strong id="imageCount"></strong><button id="closemodal" type="button" class="secondary">${tx('close')}</button></div><img id="largePhoto" style="display:block;width:100%;height:auto;max-height:65vh;object-fit:contain;border-radius:12px" alt="${esc(x.title)}"><div class="actions" style="justify-content:space-between"><button type="button" class="secondary" id="prevPhoto">←</button><button type="button" class="secondary" id="nextPhoto">→</button></div></section>`;
+  document.body.append(overlay);const update=()=>{overlay.querySelector('#largePhoto').src=urls[i];overlay.querySelector('#imageCount').textContent=`${i+1} / ${urls.length}`;overlay.querySelector('#prevPhoto').disabled=i===0;overlay.querySelector('#nextPhoto').disabled=i===urls.length-1};
+  const close=()=>{document.removeEventListener('keydown',key);overlay.remove()};const key=e=>{if(e.key==='Escape')close();if(e.key==='ArrowLeft'){i=Math.max(0,i-1);update()}if(e.key==='ArrowRight'){i=Math.min(urls.length-1,i+1);update()}};
+  document.addEventListener('keydown',key);overlay.querySelector('#closemodal').onclick=close;overlay.querySelector('#prevPhoto').onclick=()=>{i--;update()};overlay.querySelector('#nextPhoto').onclick=()=>{i++;update()};overlay.onclick=e=>{if(e.target===overlay)close()};update();
+}
+function showReport(target){
+  if(!user){page='account';itemId=null;profileView=null;draw();info(tx('signin'),true);return}
+  const overlay=document.createElement('div');overlay.className='modal';
+  overlay.innerHTML=`<div class="box panel" role="dialog" aria-modal="true"><h2>${tx('report')}</h2><form id="reportform"><label class="field">${tx('reason')}<select required id="reason"><option value="Suspected scam">${lang==='fo'?'Møguligt svik':'Possible scam'}</option><option value="Misleading listing">${lang==='fo'?'Villleiðandi upplýsingar':'Misleading listing'}</option><option value="Abusive behaviour">${lang==='fo'?'Óhóskandi atferð':'Abusive behaviour'}</option><option value="Other concern">${lang==='fo'?'Annað':'Other concern'}</option></select></label><label class="field">${tx('details')}<textarea id="details" maxlength="1000"></textarea></label><div class="actions"><button class="primary" type="submit">${tx('reportSend')}</button><button class="secondary" type="button" id="cancelreport">${tx('close')}</button></div><p class="status" id="reportstatus" role="status"></p></form></div>`;
+  document.body.append(overlay);overlay.querySelector('#cancelreport').onclick=()=>overlay.remove();
+  overlay.querySelector('#reportform').onsubmit=async e=>{
+    e.preventDefault();const button=overlay.querySelector('[type=submit]'),status=overlay.querySelector('#reportstatus');button.disabled=true;
+    try{const body={reporter_id:user.id,reason:overlay.querySelector('#reason').value,details:overlay.querySelector('#details').value.trim(),...target};
+      const {error}=await db.from('fm_reports').insert(body);if(error)throw error;status.textContent=tx('reportSent');setTimeout(()=>overlay.remove(),1300)
+    }catch(err){status.textContent=err.message+' · '+tx('notReady');button.disabled=false}
+  }
+}
+async function toggleBlock(id){
+  if(!user||!id||user.id===id)return;
+  const wasBlocked=blockedIds.has(id);const result=wasBlocked
+    ?await db.from('fm_blocks').delete().eq('blocker_id',user.id).eq('blocked_id',id)
+    :await db.from('fm_blocks').insert({blocker_id:user.id,blocked_id:id});
+  if(result.error){info(result.error.message+' · '+tx('notReady'),true);return}
+  if(wasBlocked)blockedIds.delete(id);else blockedIds.add(id);
+  info(wasBlocked?tx('unblock'):tx('blockDone'));
+  if(profileView)draw();else if(page==='account')account();else draw();
+}
+function account(){if(user){app.innerHTML=`<h2>${tx('account')}</h2><div class="box"><strong>${esc(user.user_metadata?.username||'')}</strong><p>${esc(user.email)}</p><div id="v11profile"></div><button class="primary" id="logout">${tx('logout')}</button><p id="authstatus" role="status"></p></div>${note()}`;renderMyProfile();app.querySelector('#logout').onclick=async()=>{const {error}=await db.auth.signOut();if(error){app.querySelector('#authstatus').textContent=error.message;return}user=null;threads=[];cleanup();clearExtras();page='account';draw()};return}app.innerHTML=`<h2>${tx('account')}</h2><div class="box"><div class="actions"><button class="secondary" id="reg">${tx('register')}</button><button class="secondary" id="log">${tx('login')}</button></div><form id="authform">${authTab==='register'?`<label class="field">${tx('username')}<input id="username" required maxlength="40"></label>`:''}<label class="field">${tx('email')}<input id="email" type="email" required></label><label class="field">${tx('password')}<input id="password" type="password" minlength="6" required></label><button class="primary" id="submit" type="submit">${tx(authTab)}</button></form><p class="status" id="authstatus" role="status"></p></div>`;app.querySelector('#reg').onclick=()=>{authTab='register';account()};app.querySelector('#log').onclick=()=>{authTab='login';account()};app.querySelector('#authform').onsubmit=async e=>{e.preventDefault();const msg=app.querySelector('#authstatus'),btn=app.querySelector('#submit');if(!db){msg.textContent='Supabase unavailable';return}btn.disabled=true;try{const email=app.querySelector('#email').value.trim(),password=app.querySelector('#password').value;if(authTab==='register'){const username=app.querySelector('#username').value.trim();if(!username)throw Error('Username required');const {data,error}=await db.auth.signUp({email,password,options:{data:{username},emailRedirectTo:SITE}});if(error)throw error;if(data.session){user=data.user;draw()}else msg.textContent=lang==='fo'?'Kanna teldupostin og vátta kontuna.':'Check email and confirm your account.'}else{const {data,error}=await db.auth.signInWithPassword({email,password});if(error)throw error;user=data.user;draw()}}catch(error){msg.textContent=error.message}finally{btn.disabled=false}}}
+document.querySelector('#lang').onclick=()=>{lang=lang==='fo'?'en':'fo';draw()};draw();if(db){db.auth.onAuthStateChange((_event,session)=>{const prev=user?.id;user=session?.user||null;if(prev!==user?.id){cleanup();threadId=null;if(page==='account'||page==='messages'||page==='sell')draw();if(user)loadExtras();else clearExtras()}});db.auth.getUser().then(({data,error})=>{if(!error){user=data.user||null;if(page==='account'||page==='messages'||page==='sell')draw();if(user)loadExtras();else clearExtras()}}).catch(()=>{});reload()}
+})();</script></body></html>
